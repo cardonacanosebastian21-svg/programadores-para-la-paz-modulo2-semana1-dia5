@@ -1,8 +1,8 @@
 Bitácora de pruebas de API – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Prueba 1: Consultar propuestas
 
@@ -15,21 +15,21 @@ La API muestra la lista de propuestas.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: si
 
 Prueba 2: Enviar propuesta completa
 
 Ruta:
 POST /api/propuestas
 
-Datos enviados:
-Título:
-Mensaje:
-Categoría:
-Audiencia:
-Tono:
-Llamado a la acción:
-Autor:
+Datos enviados: La API guarda la propuesta y responde con mensaje de confirmación.
+Título: Internet para todos en la Comuna 4
+Mensaje: Propuesta para instalar puntos de Wi-Fi gratuito en parques principales.
+Categoría: Convivencia digital
+Audiencia: comunidad general
+Tono: convocante
+Llamado a la acción: Firma esta petición para llevar conectividad a nuestro barrio.
+Autor: Grupo juvenil comunitario
 
 Resultado esperado:
 La API guarda la propuesta y responde con mensaje de confirmación.
@@ -37,29 +37,29 @@ La API guarda la propuesta y responde con mensaje de confirmación.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: si
 
 Prueba 3: Enviar sin título
 
 Resultado esperado:
 La API responde que falta el título.
 
-Resultado observado:
+Resultado observado: Falta el título. Toda propuesta debe tener un título claro.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: si
 
 Prueba 4: Enviar sin mensaje
 
-Resultado esperado:
+Resultado esperado: 
 La API responde que falta el mensaje.
 
-Resultado observado:
+Resultado observado: Falta el mensaje. Toda propuesta debe explicar su propósito comunitario.
 
 ¿Funcionó?
-Respuesta:
+Respuesta:si
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender el funcionamiento de la API?
 
-Respuesta:
+Respuesta: todas

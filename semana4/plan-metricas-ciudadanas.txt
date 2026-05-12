@@ -1,51 +1,51 @@
 Plan corto de métricas ciudadanas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo de 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Una métrica ciudadana es un dato sencillo que ayuda a hacer seguimiento sin invadir la privacidad.
 
 1. ¿Qué se quiere observar?
 
-Respuesta:
+Respuesta: Queremos observar el nivel de tracción y confianza que la juventud del Suroeste Antioqueño tiene en nuestro modelo de "Ingeniería de Oportunidades", midiendo qué tan efectiva es nuestra arquitectura para conectar el talento rural con soluciones reales.
 
 2. Métrica 1:
 Ejemplo: número de propuestas recibidas.
 
-Respuesta:
+Respuesta: Número de jóvenes vinculados al "Ecosistema Digital de Oportunidades"
 
 3. ¿Cada cuánto se revisará esta métrica?
 Ejemplo: semanal, quincenal, mensual.
 
-Respuesta:
+Respuesta: quincenal
 
 4. ¿Qué decisión puede tomar la comunidad con esta información?
 
-Respuesta:
+Respuesta: Si el número de registros es bajo en una vereda específica, la comunidad y el Comité pueden decidir desplegar a los "Embajadores Juveniles" en ese territorio para realizar una activación presencial y cerrar la brecha digital.
 
 5. Métrica 2:
 Ejemplo: número de propuestas por categoría.
 
-Respuesta:
+Respuesta: Porcentaje de proyectos rurales vs. urbanos radicados.
 
 6. ¿Cómo ayuda esta métrica a organizar mejor la participación?
 
-Respuesta:
+Respuesta: Nos permite garantizar la Simbiosis Rural-Urbana que dictan nuestros estatutos. Si vemos que hay demasiadas propuestas urbanas, podemos incentivar convocatorias exclusivas para el campo para mantener el equilibrio del ecosistema.
 
 7. Métrica 3:
 Ejemplo: número de mensajes que requieren revisión editorial.
 
-Respuesta:
+Respuesta: Número de convenios o alianzas de "Valor Compartido" gestionados.
 
 8. ¿Qué datos personales NO se deben recolectar para estas métricas?
 
-Respuesta:
+Respuesta: Para mantener la seguridad y privacidad, NO recolectaremos direcciones exactas de residencia, números de teléfono privados en bases públicas, inclinaciones políticas, ni datos sensibles de menores de edad sin el consentimiento expreso de sus tutores. Solo usamos datos agregados y anonimizados.
 
 9. ¿Cómo se relacionan las métricas con transparencia y rendición de cuentas?
 
-Respuesta:
+Respuesta: Las métricas son la prueba de nuestra Responsabilidad Fiduciaria. Al presentar datos claros en las Asambleas, demostramos que los recursos (tiempo, talento y capital) están generando un impacto social real y no se están quedando en la burocracia, fortaleciendo la confianza de los donantes.
 
 10. Escribe un compromiso de uso responsable de métricas:
 
-Respuesta:
+Respuesta: En Sueños en Ruta, nos comprometemos a que cada dato recolectado sirva exclusivamente como combustible para la innovación social. Las métricas nunca serán herramientas de control o exclusión, sino puentes para visibilizar el potencial de nuestra juventud. Nuestra prioridad es la dignidad del joven y la protección de su identidad mientras escalamos su impacto hacia el mundo.

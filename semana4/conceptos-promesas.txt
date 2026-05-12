@@ -1,47 +1,47 @@
 Conceptos básicos de promesas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta: es un objeto que representa un valor que estará disponible ahora, en el futuro o nunca.
 
 2. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta: porque la red es lenta comparada con la velocidad del procesador.
 
 3. ¿Qué significa esperar una respuesta del servidor?
 
-Respuesta:
+Respuesta: significa que tu código está en una fase de "pausa activa".
 
 4. ¿Qué hace .then()?
 
-Respuesta:
+Respuesta: es el que le dice a JavaScript: "Cuando la promesa se cumpla, haz esto"
 
 5. ¿Qué hace .catch()?
 
-Respuesta:
+Respuesta: se encarga de capturar cualquier error que ocurra durante la ejecución de la promesa.
 
 6. ¿Qué diferencia hay entre una respuesta exitosa y un error?
 
-Respuesta:
+Respuesta: es el camino que toma tu código y el resultado que obtienes.
 
 7. ¿Qué hace respuesta.json() en esta práctica?
 
-Respuesta:
+Respuesta: traduce el mensaje del servidor para que JavaScript lo entienda.
 
 8. ¿Qué pasa si el servidor no está funcionando?
 
-Respuesta:
+Respuesta: "No fue posible cargar las propuestas. Revisa que el servidor esté funcionando."
 
 9. ¿Por qué una plataforma comunitaria debe mostrar errores comprensibles?
 
-Respuesta:
+Respuesta: porque la confianza y la experiencia del usuario dependen de ello.
 
 10. ¿Cómo se relacionan promesas, fetch y API?
 
-Respuesta:
+Respuesta: Usas fetch para llamar a una API y manejas la espera y el resultado a través de una promesa.

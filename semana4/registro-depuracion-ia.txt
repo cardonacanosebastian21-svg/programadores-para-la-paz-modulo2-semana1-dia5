@@ -1,8 +1,8 @@
 Registro de depuración con IA – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Importante:
 La IA puede apoyar la depuración, pero toda sugerencia debe revisarse, entenderse y probarse antes de aceptarse.
@@ -10,32 +10,31 @@ La IA puede apoyar la depuración, pero toda sugerencia debe revisarse, entender
 1. Error o duda técnica revisada:
 Ejemplos: no funciona fetch, no carga la API, error en JSON, el formulario no envía, el servidor no inicia.
 
-Respuesta:
+Respuesta:No sabía cómo conectar mi código a un sitio web real para traer datos y mostrarlos con la hora exacta.
 
 2. Pregunta formulada a la IA:
-
-Respuesta:
+ ¿Cómo hago para que el código diga la hora y se conecte a un sitio web usando fetch?
 
 3. Resumen de la sugerencia recibida:
 
-Respuesta:
+Respuesta: Se sugirió usar new Date().toLocaleString() para capturar la hora y encadenar métodos .then(), .catch() y .finally() para manejar la respuesta de la API de forma segura.
 
 4. ¿Qué parte de la sugerencia entendiste?
 
-Respuesta:
+Respuesta: Entendí que el .then() es para cuando la conexión es exitosa, el .catch() para errores y el .finally() se ejecuta siempre al terminar.
 
 5. ¿Qué cambio aplicaste?
 
-Respuesta:
+Respuesta: Agregué un console.log con la fecha al inicio y al final del bloque de fetch y completé la conversión de la respuesta con .json().
 
 6. ¿Cómo probaste que funcionó?
 
-Respuesta:
+Respuesta: Ejecuté el código en la terminal y verifiqué que apareciera primero la hora, luego el objeto con los datos del post y finalmente el mensaje de "Proceso finalizado".
 
 7. ¿Qué aprendiste de la depuración?
 
-Respuesta:
+Respuesta: Aprendí que fetch es asíncrono (tarda tiempo) y que si no uso .json(), los datos no se pueden leer directamente como un objeto de JavaScript.
 
 8. ¿La IA resolvió todo o necesitaste verificar por tu cuenta?
 
-Respuesta:
+Respuesta: La IA me dio la estructura, pero tuve que verificar manualmente que la URL de la API fuera la correcta y asegurarme de cerrar bien los paréntesis en mi editor de código

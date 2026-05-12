@@ -1,8 +1,8 @@
 Modelo de datos tipo message – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Un mensaje comunitario debe tener una estructura clara antes de publicarse o guardarse.
 
@@ -51,7 +51,7 @@ Momento en que fue recibida la propuesta.
 Campos opcionales:
 
 1. fuente
-Respuesta:
+Respuesta: 
 
 2. evidenciaMinima
 Respuesta:
@@ -83,3 +83,4 @@ Explica con tus palabras:
 ¿Por qué este modelo ayuda a organizar mejor la información comunitaria?
 
 Respuesta:
+El modelo de datos estructurado organiza la información comunitaria al exigir campos clave (título, categoría, audiencia) y reglas de calidad, lo que evita mensajes confusos, estigmatizantes o sin propósito, garantizando una comunicación responsable. Los campos opcionales, como fuente y evidenciaMinima, fortalecen la veracidad de los mensajes, mientras que el responsableRevision asegura el cumplimiento de las normas.

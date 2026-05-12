@@ -1,16 +1,54 @@
 [
-    {
-      "id": 1,
-      "titulo": "Canal de información verificada",
-      "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
-      "categoria": "prevencion-desinformacion",
-      "audiencia": "comunidad general",
-      "tono": "informativo",
-      "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
-      "autor": "Equipo comunitario",
-      "estado": "recibida",
-      "revisionEditorial": "pendiente",
-      "fecha": "2026-04-26T00:00:00.000Z"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "titulo": "Canal de información verificada",
+    "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
+    "autor": "Equipo comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-04-26T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-05-12T19:10:48.918Z"
+  },
+  {
+    "id": 3,
+    "titulo": "Internet para todos en la Comuna 4",
+    "mensaje": "Propuesta para instalar puntos de Wi-Fi gratuito en parques principales.",
+    "categoria": "convivencia-digital",
+    "audiencia": "comunidad general",
+    "tono": "convocante",
+    "llamadoAccion": "Firma esta petición para llevar conectividad a nuestro barrio.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-05-12T19:47:39.600Z"
+  },
+  {
+    "id": 4,
+    "titulo": "m",
+    "mensaje": ".",
+    "categoria": "convivencia-digital",
+    "audiencia": "comunidad general",
+    "tono": "convocante",
+    "llamadoAccion": "Firma esta petición para llevar conectividad a nuestro barrio.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-05-12T19:50:05.556Z"
+  }
+]

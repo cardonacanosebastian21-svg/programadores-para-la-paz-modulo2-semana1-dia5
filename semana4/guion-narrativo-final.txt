@@ -1,61 +1,65 @@
 Guion narrativo final – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo de 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Título de la herramienta o sección comunitaria:
 
-Respuesta:
+Respuesta: Nodo Global: El Ascensor de Oportunidades Rurales
 
 1. Narrativa digital
 
 ¿Qué necesidad comunitaria atiende esta herramienta?
 
-Respuesta:
+Respuesta: Atiende la desconexión histórica y la "fuga de cerebros" de la juventud rural. Esta herramienta centraliza el acceso a becas, capital semilla y formación técnica, eliminando la barrera de la distancia y convirtiendo la vereda en un centro de alto rendimiento competitivo.
 
 2. Audiencia
 
 ¿A quién va dirigida?
 
-Respuesta:
+Respuesta: A jóvenes entre 14 y 28 años de la zona rural y urbana de Santa Bárbara y el Suroeste Antioqueño, así como a posibles aliados estratégicos (ONG, empresas y entes gubernamentales) que buscan invertir en talento joven.
 
 3. Tono
 
 ¿Qué tono debe usar la comunicación?
 
-Respuesta:
+Respuesta: Visionario, inspirador y disruptivo. Debe sonar como una invitación al éxito colectivo, usando un lenguaje que combine la mística del territorio con la agilidad de la innovación tecnológica.
 
 4. Llamado a la acción
 
 ¿Qué debe hacer la comunidad después de leer o usar esta herramienta?
 
-Respuesta:
+Respuesta: Registrar su perfil en nuestro Ecosistema Digital de Oportunidades y postular su primer proyecto o iniciativa local para recibir acompañamiento técnico del Nodo Central.
 
 5. Lenguaje responsable y no estigmatizante
 
 ¿Cómo se evitarán mensajes ofensivos, alarmistas, excluyentes o que refuercen prejuicios?
 
-Respuesta:
+Respuesta: Sustituiremos la narrativa del "joven vulnerable" o "víctima" por la de "Agente de Transformación" y "Aliado Estratégico". No hablaremos de "ayuda", sino de "inversión en talento". Evitaremos mostrar la ruralidad como un espacio de carencia, presentándolo en cambio como un laboratorio de sostenibilidad y sabiduría.
 
 6. Reglas editoriales mínimas
 
 Escribe tres reglas que debe cumplir un mensaje antes de publicarse.
 
-Regla 1:
+Regla 1: Todo mensaje debe resaltar al menos una solución o potencialidad del territorio antes de mencionar un problema.
 
-Regla 2:
+Regla 2: Se debe usar un lenguaje inclusivo y accesible, evitando tecnicismos legales innecesarios para que el joven de la vereda más lejana nos entienda.
 
-Regla 3:
+Regla 3: Ninguna publicación sale sin un enlace directo a una oportunidad real (beca, curso, convocatoria) o un canal de contacto humano.
 
 7. Mensaje principal
 
 Escribe un mensaje breve para presentar la herramienta a la comunidad.
 
-Respuesta:
+Respuesta: ¡El campo ya no espera, el campo lidera! 
+Presentamos Nodo Global, la plataforma de Sueños en Ruta donde tu talento rural se conecta con las oportunidades del mundo. 
+No tienes que irte para crecer; quédate para transformar. 
+Entra hoy y activa tu motor de innovación. 
+¡Santa Bárbara es el inicio de tu expansión!
 
 8. Respuesta de confirmación
 
 Escribe una respuesta clara para una persona que envía una propuesta.
 
-Respuesta:
+Respuesta: ¡Recibido, innovador(a)! 💡 Tu propuesta ya está en las manos de nuestro Comité Coordinador. En Sueños en Ruta valoramos tu visión y la trataremos con la importancia que merece. En un máximo de 5 días hábiles nos pondremos en contacto contigo para potenciar esta idea juntos. ¡Gracias por creer en el poder de nuestro territorio!

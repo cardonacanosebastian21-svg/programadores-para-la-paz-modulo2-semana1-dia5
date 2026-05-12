@@ -1,8 +1,8 @@
 Reflexión de cierre – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Sebastian Cardona Cano
+Fecha: 12 de mayo del 2026
+Nombre de la rama: sebastian_cardona_cano
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
@@ -30,3 +30,11 @@ En tu respuesta menciona al menos cuatro de estas ideas:
 - cultura de paz
 
 Respuesta:
+Esta semana aprendí que la programación y la comunicación digital no son áreas aisladas,
+sino que se entrelazan para construir espacios seguros. Al implementar validaciones
+técnicas, no solo protegemos el software, sino que garantizamos que la información
+que llega a la audiencia sea íntegra y veraz. Una narrativa digital bien construida,
+que emplee un lenguaje responsable y no estigmatizante, es fundamental para
+evitar la desinformación y el odio en red. Entender este vínculo permite que el
+código trascienda lo técnico y se convierta en una herramienta para la
+cultura de paz, donde cada interacción digital promueva el respeto y la inclusión social.
